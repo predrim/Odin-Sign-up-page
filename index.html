@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Document</title>
+</head>
+
+<body>
+    <div class="side-bar">
+        <div class="logo-background"> <img src="images/odin-lined.png" alt="logo" class="logo-img"> ODIN FALLS</div>
+        <figcaption>Photo by <a href="https://unsplash.com/pt-br/@lifeof_peter_">Peter Thomas</a> on <a href="https://unsplash.com/pt-br">Unsplash</a> </figcaption>
+    </div>
+    <main>
+        <div class="intro-text">
+            <p>We sell waterfalls!</p>
+
+            <p class="small-text">Don't ask me how that works.</p>
+
+            <p>You <i>know</i> you want one.</p>
+        </div>
+        <form action="#" method="post">
+            <div class="form-container">
+
+                <span class="form-title">Let's do this!</span>
+
+                <div class="input-group">
+                    <div class="input-container">
+                        <label for="first-name">FIRST NAME *</label>
+                        <input type="text" name="first-name" id="first-name" required>
+                    </div>
+                    <div class="input-container">
+                        <label for="last-name">LAST NAME</label>
+                        <input type="text" name="last-name" id="last-name">
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <div class="input-container">
+                        <label for="user-email">EMAIL *</label>
+                        <input type="email" name="user-email" id="user-email" required>
+                    </div>
+                    <div class="input-container">
+                        <label for="phone-number">PHONE NUMBER</label>
+                        <input type="tel" autocomplete="tel" "phone-number" id="phone-number"
+                            title="Your phone number should be in the following format: +XX (XX) XXXXXXXX">
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <div class="input-container">
+                        <label for="password">PASSWORD *</label>
+                        <input type="password" minlength=6 name="password" id="password" required>
+                    </div>
+                    <div class="input-container">
+                        <label for="confirm-password">CONFIRM PASSWORD *</label>
+                        <input type="password" minlength=6 name="confirm-password" id="confirm-password" required>
+                    </div>
+                </div>
+
+            </div>
+            <div class="button-container">
+                <button type="submit" class="submit-button">Create Account</button>
+                <p>Already have an account? <a class="log-in-link" href="#">Log in</a></p>
+            </div>
+        </form>
+    </main>
+</body>
+
+</html>
